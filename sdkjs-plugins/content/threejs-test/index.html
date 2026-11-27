@@ -23,12 +23,17 @@
 </head>
 <body>
   <div id="label">Three.js Test — Drag to rotate, scroll to zoom</div>
+  <script type="importmap">
+  {
+    "imports": {
+      "three": "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js",
+      "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"
+    }
+  }
+  </script>
   <script type="module">
-    import * as THREE from
-      'https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js';
-
-    import { OrbitControls } from
-      'https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/controls/OrbitControls.js';
+    import * as THREE from 'three';
+    import { OrbitControls } from 'three/addons/controls/OrbitControls.js';
 
     const scene = new THREE.Scene();
     scene.background = new THREE.Color(0x333333);
