@@ -6,7 +6,7 @@
     {
       "description": "A simple interactive 3D test.",
       "url": "index.html",
-      "type": "window",
+      "type": "background",
       "size": [800, 600],
       "EditorsSupport": ["slide"],
       "isViewer": false
