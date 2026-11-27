@@ -1,0 +1,15 @@
+{
+  "name": "Three.js Test",
+  "guid": "asc.{8E3D7A21-6F42-4B91-A5C8-2D7E9F104B63}",
+  "version": "1.0.0",
+  "variations": [
+    {
+      "description": "A simple interactive 3D test.",
+      "url": "index.html",
+      "type": "window",
+      "size": [800, 600],
+      "EditorsSupport": ["slide"],
+      "isViewer": false
+    }
+  ]
+}
